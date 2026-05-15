@@ -1,8 +1,8 @@
-export default function RecruiterDashboard() {
-  return (
-    <div className="p-4">
-      <h2 className="text-xl font-bold">Recruiter Dashboard</h2>
-      <p>Post and manage job listings</p>
-    </div>
-  );
+import withAuth from "../hoc/withAuth";
+import withRole from "../hoc/withRole";
+
+function RecruiterDashboard() {
+  return <div>Recruiter Dashboard</div>;
 }
+
+export default withAuth(withRole("recruiter")(RecruiterDashboard));

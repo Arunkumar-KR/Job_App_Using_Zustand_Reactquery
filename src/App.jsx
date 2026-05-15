@@ -35,11 +35,11 @@ export default function App() {
           <Route path="/saved" element={<SavedJobs />} />
 
           {role === "candidate" && (
-            <Route path="/dashboard" element={<CandidateDashboard />} />
+            <Route path="/candidate-dashboard" element={<CandidateDashboard />} />
           )}
 
           {role === "recruiter" && (
-            <Route path="/dashboard" element={<RecruiterDashboard />} />
+            <Route path="/recruiter-dashboard" element={<RecruiterDashboard />} />
           )}
 
         </Routes>
